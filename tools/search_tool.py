@@ -1,6 +1,5 @@
 def search_web_simulated(query: str):
     return [
-        [
         {
             "title": "AI Agents Overview",
             "source": "internal-demo-source",
@@ -16,5 +15,4 @@ def search_web_simulated(query: str):
             "source": "internal-demo-source",
             "summary": "Tool calling allows AI systems to interact with APIs, databases, files, and external services."
         }
-    ]
     ]
